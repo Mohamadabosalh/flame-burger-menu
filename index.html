@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0d0b09">
+  <meta name="description" content="FLAME BURGER — a premium digital burger menu by MH DEV.">
+  <title>FLAME BURGER | Real Burgers. Real Flavor.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800;900&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header" id="header">
+    <a class="brand" href="#home" aria-label="Flame Burger home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 40"><path d="M17 1c2 8-3 10-1 16 1-5 5-6 6-11 6 7 9 14 7 21-2 8-8 12-14 12S2 34 2 25c0-7 5-12 9-17 0 6 2 8 4 9-1-6 2-10 2-16Z"/></svg>
+      </span>
+      <span><strong>FLAME</strong><small>BURGER</small></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#menu" data-i18n="navMenu">תפריט</a>
+      <a href="#story" data-i18n="navStory">הסיפור שלנו</a>
+      <a href="#contact" data-i18n="navContact">צור קשר</a>
+    </nav>
+    <div class="header-actions">
+      <div class="language-switcher" role="group" aria-label="Language">
+        <button data-lang="he" class="active">HE</button>
+        <button data-lang="ar">AR</button>
+        <button data-lang="en">EN</button>
+      </div>
+      <button class="header-cart" data-open-cart aria-label="Open basket">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h2l2.4 11.2a2 2 0 0 0 2 1.6h7.8a2 2 0 0 0 2-1.6L21 7H7M10 20h.01M17 20h.01"/></svg>
+        <span class="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="ember-field" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i><i></i>
+      </div>
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="heroEyebrow">אש אמיתית. חומרי גלם מעולים.</p>
+        <h1><span data-i18n="heroLine1">המבורגר אמיתי.</span><br><em data-i18n="heroLine2">טעם אמיתי.</em></h1>
+        <p class="hero-text" data-i18n="heroText">בשר טרי שנטחן מדי יום, נצרב על אש גלויה ומוגש בדיוק כמו שהמבורגר צריך להיות.</p>
+        <div class="hero-cta">
+          <a class="primary-btn" href="#menu"><span data-i18n="exploreMenu">לתפריט שלנו</span><b>↓</b></a>
+          <div class="rating"><strong>4.9</strong><span>★★★★★<small data-i18n="reviews">+500 ביקורות</small></span></div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Gourmet Flame Burger">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <img class="hero-burger" src="assets/images/flame-burger-hero.png" alt="המבורגר גורמה כפול של Flame Burger">
+        <div class="ingredient ing-one"><span>CHILI</span></div>
+        <div class="ingredient ing-two"><span>100%</span><small data-i18n="freshBeef">בקר טרי</small></div>
+        <div class="ingredient ing-three"><span class="mini-flame"><svg viewBox="0 0 32 40" aria-hidden="true"><path d="M17 1c2 8-3 10-1 16 1-5 5-6 6-11 6 7 9 14 7 21-2 8-8 12-14 12S2 34 2 25c0-7 5-12 9-17 0 6 2 8 4 9-1-6 2-10 2-16Z"/></svg></span></div>
+      </div>
+      <div class="hero-bottom">
+        <span>EST. 2024</span><span class="scroll-hint"><i></i><b data-i18n="scroll">גלו עוד</b></span><span>TEL AVIV</span>
+      </div>
+    </section>
+
+    <section class="ticker" aria-hidden="true">
+      <div>SMASHED FRESH <i>✦</i> GRILLED WITH FIRE <i>✦</i> MADE WITH PASSION <i>✦</i> SMASHED FRESH <i>✦</i> GRILLED WITH FIRE <i>✦</i></div>
+    </section>
+
+    <section class="menu-section section" id="menu">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow" data-i18n="menuEyebrow">בחרו את הלהבה שלכם</p>
+          <h2 data-i18n="ourMenu">התפריט שלנו</h2>
+        </div>
+        <p data-i18n="menuIntro">כל מנה מוכנה במקום מחומרי גלם טריים, בלי קיצורי דרך ועם הרבה אש.</p>
+      </div>
+      <div class="menu-tools">
+        <div class="categories" id="categories"></div>
+        <label class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+          <input id="searchInput" type="search" data-i18n-placeholder="search" placeholder="חיפוש בתפריט..." autocomplete="off">
+        </label>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="empty-state" id="emptyState" hidden data-i18n="noResults">לא מצאנו מנות מתאימות.</p>
+    </section>
+
+    <section class="story-section section" id="story">
+      <div class="story-image reveal">
+        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1200&q=85" alt="Freshly prepared gourmet burger" loading="lazy">
+        <div class="story-stamp"><strong>100%</strong><span data-i18n="freshDaily">טרי<br>מדי יום</span></div>
+      </div>
+      <div class="story-copy reveal">
+        <p class="eyebrow" data-i18n="storyEyebrow">לא עוד המבורגר</p>
+        <h2 data-i18n="storyTitle">אנחנו מאמינים<br>שאפשר לטעום <em>תשוקה.</em></h2>
+        <p data-i18n="storyText">הכול מתחיל בבשר מקומי איכותי, לחמניות בריוש שנאפות עבורנו וירקות שמגיעים טריים בכל בוקר. כל קציצה נמעכת על הפלאנצ'ה הלוהטת לקבלת קראסט מושלם.</p>
+        <div class="story-stats">
+          <div><strong>100%</strong><span data-i18n="localBeef">בקר מקומי</span></div>
+          <div><strong>0</strong><span data-i18n="shortcuts">קיצורי דרך</span></div>
+          <div><strong>1</strong><span data-i18n="bigLove">אהבה גדולה</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section" id="contact">
+      <div class="contact-top reveal">
+        <p class="eyebrow" data-i18n="visitEyebrow">בואו רעבים</p>
+        <h2 data-i18n="visitTitle">הלהבה כבר דולקת.</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-item reveal"><span>01</span><h3 data-i18n="location">מיקום</h3><p data-i18n="address">רחוב הדגמה 24, תל אביב<br><small>כתובת להמחשה בלבד</small></p></div>
+        <div class="contact-item reveal"><span>02</span><h3 data-i18n="hours">שעות פתיחה</h3><p data-i18n="hoursValue">א׳–ה׳ 12:00–00:00<br>ו׳–ש׳ 12:00–01:00</p></div>
+        <div class="contact-item reveal"><span>03</span><h3 data-i18n="talk">דברו איתנו</h3><p><span id="contactPhone">03-555-0199</span><br><span id="contactEmail">hello@flameburger.demo</span></p></div>
+      </div>
+      <div class="contact-actions reveal">
+        <a class="outline-btn" id="contactWhatsapp" target="_blank" rel="noopener" data-i18n="whatsapp">WhatsApp</a>
+        <a class="outline-btn" id="contactInstagram" target="_blank" rel="noopener">Instagram</a>
+        <a class="outline-btn" id="contactMaps" target="_blank" rel="noopener" data-i18n="maps">Google Maps</a>
+      </div>
+      <div class="qr-block reveal">
+        <div><p class="eyebrow" data-i18n="scanEyebrow">התפריט אצלכם בנייד</p><h3 data-i18n="scanTitle">סרקו. בחרו. הזמינו.</h3></div>
+        <div class="qr-frame"><img id="qrCode" alt="QR code for this digital menu" width="148" height="148"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#home"><span class="brand-mark"><svg viewBox="0 0 32 40"><path d="M17 1c2 8-3 10-1 16 1-5 5-6 6-11 6 7 9 14 7 21-2 8-8 12-14 12S2 34 2 25c0-7 5-12 9-17 0 6 2 8 4 9-1-6 2-10 2-16Z"/></svg></span><span><strong>FLAME</strong><small>BURGER</small></span></a>
+    <div class="footer-credit"><strong>Designed &amp; Developed by MH DEV</strong><span>Your digital presence starts here.</span></div>
+    <span id="demoLabel">© 2025 — DEMO PROJECT</span>
+  </footer>
+
+  <button class="floating-cart" data-open-cart aria-label="Open basket">
+    <span class="cart-icon"><svg viewBox="0 0 24 24"><path d="M3 3h2l2.4 11.2a2 2 0 0 0 2 1.6h7.8a2 2 0 0 0 2-1.6L21 7H7M10 20h.01M17 20h.01"/></svg><b class="cart-count">0</b></span>
+    <span><small data-i18n="yourOrder">ההזמנה שלך</small><strong id="floatingTotal">₪0</strong></span>
+  </button>
+
+  <div class="modal-backdrop" id="productModal" aria-hidden="true">
+    <div class="product-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" data-close-modal aria-label="Close">×</button>
+      <div class="modal-image"><img id="modalImage" alt=""></div>
+      <div class="modal-content">
+        <div id="modalBadges" class="badges"></div>
+        <p class="eyebrow" id="modalCategory"></p>
+        <h2 id="modalTitle"></h2>
+        <p id="modalDescription"></p>
+        <div class="modal-footer"><strong id="modalPrice"></strong><button class="primary-btn" id="modalAdd"><span data-i18n="addToOrder">הוספה להזמנה</span><b>＋</b></button></div>
+      </div>
+    </div>
+  </div>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-header">
+      <div><p class="eyebrow" data-i18n="yourOrder">ההזמנה שלך</p><h2 data-i18n="basket">סל ההזמנה</h2></div>
+      <button class="modal-close" data-close-cart aria-label="Close">×</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-empty" id="cartEmpty">
+      <span>☰</span><h3 data-i18n="emptyCart">הסל עדיין ריק</h3><p data-i18n="emptyCartText">הוסיפו משהו טעים מהתפריט.</p>
+    </div>
+    <div class="cart-summary">
+      <div><span data-i18n="subtotal">סכום ביניים</span><strong id="cartSubtotal">₪0</strong></div>
+      <small data-i18n="checkoutNote">ההזמנה תישלח למסעדה דרך WhatsApp</small>
+      <button class="whatsapp-order" id="whatsappOrder"><span data-i18n="sendOrder">שליחת הזמנה ב־WhatsApp</span><b>↗</b></button>
+    </div>
+  </aside>
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <!-- Editable data first, then site logic -->
+  <script src="js/data/config.js"></script>
+  <script src="js/data/translations.js"></script>
+  <script src="js/data/products.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
